@@ -1,1 +1,119 @@
-
+{
+  "experiment": "Random Forest",
+  "record_type": "baseline_documentation",
+  "baseline_status": "LOCKED",
+  "source_notebook": "RF_01_Baseline_Development_and_Evaluation.ipynb",
+  "dataset": {
+    "name": "Nazario–Enron Email Dataset",
+    "total_records": 20035,
+    "class_labels": {
+      "legitimate": 0,
+      "phishing": 1
+    },
+    "training_fraction": 0.7,
+    "testing_fraction": 0.3,
+    "stratified_split": true,
+    "random_seed": 42,
+    "training": {
+      "records": 14024,
+      "legitimate": 8400,
+      "phishing": 5624
+    },
+    "testing": {
+      "records": 6011,
+      "legitimate": 3600,
+      "phishing": 2411
+    },
+    "original_dataset_sha256": "8f0a3699c511b56c06d18929273daddf0966e38f2751130c091991c436f7b62f"
+  },
+  "feature_representation": {
+    "method": "TF-IDF",
+    "number_of_features": 20000,
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "max_features": 20000,
+    "lowercase": true,
+    "dtype": "float32",
+    "matrix_format": "CSR",
+    "fitted_on": "Training dataset only",
+    "training_matrix_shape": [
+      14024,
+      20000
+    ],
+    "testing_matrix_shape": [
+      6011,
+      20000
+    ]
+  },
+  "model": {
+    "implementation": "XGBoost Random Forest",
+    "training_parameters": {
+      "objective": "binary:logistic",
+      "booster": "gbtree",
+      "num_parallel_tree": 100,
+      "max_depth": 10,
+      "learning_rate": 1.0,
+      "subsample": 0.8,
+      "colsample_bynode": 0.8,
+      "tree_method": "hist",
+      "device": "cuda",
+      "seed": 42,
+      "nthread": 4,
+      "verbosity": 0
+    },
+    "regularisation_defaults": {
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.0
+    },
+    "num_boost_round": 1,
+    "training_time_seconds": 5.97
+  },
+  "baseline_evaluation": {
+    "testing_emails": 6011,
+    "classification_threshold": 0.5,
+    "positive_class_for_metrics": 1,
+    "performance_metrics": {
+      "accuracy": 0.957578,
+      "precision": 0.971979,
+      "recall": 0.92078,
+      "f1_score": 0.945687,
+      "roc_auc": 0.993053
+    },
+    "classification_outcomes": {
+      "correctly_classified_legitimate": 3536,
+      "false_positives": 64,
+      "false_negatives": 191,
+      "correctly_classified_phishing": 2220,
+      "total_classification_errors": 255
+    },
+    "confusion_matrix": {
+      "labels": [
+        "legitimate",
+        "phishing"
+      ],
+      "rows": "Actual classes",
+      "columns": "Predicted classes",
+      "values": [
+        [
+          3536,
+          64
+        ],
+        [
+          191,
+          2220
+        ]
+      ]
+    }
+  },
+  "integrity": {
+    "runtime_configuration": "RF_Baseline_Config.json",
+    "integrity_manifest": "RF_Baseline_Manifest.json",
+    "verified_baseline_artifacts": 8,
+    "sha256_verification": "PASSED",
+    "baseline_prediction_verification": "PASSED"
+  },
+  "record_note": "Documentation snapshot of the original recorded baseline. Full reproduction requires the original runtime configuration, trained model, fitted vectorizer, data partitions and integrity manifest."
+}
