@@ -1,1 +1,35 @@
+# Explainability-Guided Phishing Email Detection
+# Shared dependencies: Logistic Regression and Random Forest
+# Existing Logistic Regression pins are retained.
+# Recorded Logistic Regression Python version: 3.13.18
 
+# Data processing and numerical computation
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+
+# Machine learning and model persistence
+scikit-learn==1.6.1
+joblib==1.5.1
+xgboost
+
+# Model explainability
+shap==0.50.0
+
+# Evaluation and visualisation
+matplotlib==3.10.3
+seaborn==0.13.2
+
+# GPU availability checks in Random Forest augmentation
+torch
+
+# Notebook display
+ipython
+
+# For exact baseline restoration, use the XGBoost version
+# recorded in RF_Baseline_Config.json and the original runtime
+# versions of other dependencies. XGBoost and PyTorch versions
+# are left unpinned because exact versions are not documented
+# in the supplied research outputs.
+# GPU training requires a compatible CUDA-enabled environment.
+# Google Colab supplies its own runtime integration.
