@@ -1,1 +1,74 @@
-
+{
+  "model": "Logistic Regression",
+  "status": "Locked baseline",
+  "source_notebook": "LR_01_Baseline_Development_and_Evaluation.ipynb",
+  "dataset": {
+    "name": "Nazario–Enron",
+    "total_emails": 20035,
+    "training": {"total": 14024, "legitimate": 8400, "phishing": 5624},
+    "testing": {"total": 6011, "legitimate": 3600, "phishing": 2411},
+    "split": {"training_fraction": 0.7, "testing_fraction": 0.3, "stratified": true, "random_seed": 42},
+    "class_labels": {"legitimate": 0, "phishing": 1}
+  },
+  "tfidf": {
+    "max_features": 50000,
+    "analyzer": "word",
+    "ngram_range": [1, 2],
+    "lowercase": true,
+    "stop_words": null,
+    "token_pattern": "(?u)\\b\\w+\\b",
+    "min_df": 2,
+    "max_df": 1.0,
+    "use_idf": true,
+    "smooth_idf": true,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "dtype": "float64",
+    "fitted_on": "training dataset"
+  },
+  "classifier": {
+    "penalty": "l2",
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "tol": 0.0001,
+    "fit_intercept": true,
+    "class_weight": null,
+    "random_state": 42,
+    "warm_start": false
+  },
+  "training": {
+    "iterations": 22,
+    "converged": true
+  },
+  "evaluation": {
+    "partition": "original testing dataset",
+    "classification_threshold": 0.5,
+    "metrics_positive_class": "phishing",
+    "metrics": {
+      "accuracy": 0.985360,
+      "precision": 0.992787,
+      "recall": 0.970552,
+      "f1_score": 0.981544,
+      "roc_auc": 0.998867,
+      "false_positive_rate": 0.004722,
+      "false_negative_rate": 0.029448
+    },
+    "classification_outcomes": {
+      "correctly_classified_legitimate": 3583,
+      "false_positives": 17,
+      "false_negatives": 71,
+      "correctly_classified_phishing": 2340,
+      "total_errors": 88,
+      "total_emails": 6011
+    }
+  },
+  "software_environment": {
+    "python": "3.13.18",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit_learn": "1.6.1",
+    "joblib": "1.5.1"
+  }
+}
