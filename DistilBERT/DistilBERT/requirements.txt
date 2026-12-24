@@ -1,1 +1,35 @@
+# DistilBERT — Explainability-Guided Phishing Email Detection
+# Recorded Python environment: 3.13.16
 
+# Numerical computation and data processing
+numpy==2.4.6
+pandas==2.2.3
+scipy
+
+# Transformer training and inference
+torch==2.14.1
+transformers==5.22.1
+datasets
+accelerate
+safetensors
+
+# Model explainability
+shap==0.50.0
+
+# Performance evaluation
+scikit-learn==1.6.1
+
+# Visualisation
+matplotlib==3.10.0
+seaborn
+
+# Notebook execution and progress reporting
+ipython
+ipykernel
+tqdm
+
+# Reproducibility
+# Version pins reflect the recorded DistilBERT experiment environment.
+# The original PyTorch build was 2.14.1+cu130; select a compatible
+# CPU or CUDA distribution for the target system.
+# Dependencies without verified original versions are left unpinned.
