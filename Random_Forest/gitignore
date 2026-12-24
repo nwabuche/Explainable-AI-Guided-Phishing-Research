@@ -1,0 +1,95 @@
+# Python caches and generated build files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments and confidential configuration
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+.envrc
+.pypirc
+.streamlit/secrets.toml
+credentials.json
+service_account*.json
+*.pem
+*.key
+
+# Jupyter and local development files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Raw corpora, private email records and training data
+data/
+datasets/
+*.mbox
+*.eml
+*.pst
+*.tar.gz
+*.zip
+Nazario_Enron_Email_Dataset*.csv
+*_Train.csv
+*_Test.csv
+*_Training_Dataset.csv
+*_Testing_Dataset.csv
+*_Original_Emails.csv
+*_Original_Surrounding_Contexts.csv
+*_Approved_*_Oversampling_*.csv
+*_SHAP_Guided_*_Oversampling_*.csv
+*_Combined_Augmented_Training_Dataset.csv
+*_Combined_Oversampled_Training_Dataset.csv
+
+# Random Forest private email records and per-email exports
+RF*_Baseline_Predictions.csv
+RF*_All_Feature_Occurrences.csv
+RF*_Legitimate_Context_Examples.csv
+RF*_Synthetic_*Emails.csv
+RF*_Synthetic_*Phishing_Emails.csv
+RF*_Augmented_Training.csv
+RF*_Whole_Training_SHAP_Details.csv
+RF*_Counterfactual_Candidates.csv
+RF*_Counterfactual_Intervention_Results.csv
+RF*_Counterfactual_Semantic_Review.csv
+RF*_Context_Aware_Candidate_Screening.csv
+RF*_Meaning_Preserving_Candidate_Discovery.csv
+
+# Generated models, checkpoints and local training artefacts
+artifacts/
+models/
+checkpoints/
+checkpoint-*/
+Locked_Baseline/
+runs/
+wandb/
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.ubj
+*.npy
+*.npz
+*_Model.json
+
+# Keep research notebooks, documentation, dependency specifications,
+# baseline configuration JSON, aggregate results and evaluation figures tracked.
