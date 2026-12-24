@@ -1,1 +1,23 @@
+# Logistic Regression — research environment
+# Recorded Python version: 3.13.18
 
+# Data processing and numerical computation
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+
+# Machine learning and model persistence
+scikit-learn==1.6.1
+joblib==1.5.1
+
+# Model explainability
+shap==0.50.0
+
+# Evaluation and visualisation
+matplotlib==3.10.3
+seaborn==0.13.2
+
+# Notebook display (version not recorded)
+ipython
+
+# Google Colab supplies its own runtime integration.
