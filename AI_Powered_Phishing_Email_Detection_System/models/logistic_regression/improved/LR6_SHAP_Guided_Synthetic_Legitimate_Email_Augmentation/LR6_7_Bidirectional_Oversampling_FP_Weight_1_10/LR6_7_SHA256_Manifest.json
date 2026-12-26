@@ -1,0 +1,18 @@
+{
+    "configuration": "SHAP-Guided Bidirectional Targeted Oversampling with FP-Specific Sample Weighting",
+    "default_weight": 1.0,
+    "files": {
+        "LR6_7_FP_Weight_1_10_Logistic_Regression.joblib": "f719e4001e5b6a98819000e212363936a799a2f060db569a2cc97fa9c4917589",
+        "LR6_7_Retraining_Configuration.json": "cbb297ebf7cbbe11296b96fe0cb052054ee0d8458c5c20a54c251865767e8be2"
+    },
+    "fn_oversampling_records": 88,
+    "fn_oversampling_weight": 1.0,
+    "fp_oversampling_records": 88,
+    "fp_oversampling_weight": 1.1,
+    "reference_manifest_sha256": "85ddecb41eb6c5d4778fbb5da974e43e7f1bcef7b8207b5e4db0063957f2d454",
+    "reference_vectorizer_reused": true,
+    "reference_vectorizer_sha256": "1ab032f68ec25a10310f68f510ebcb84454608729825ba6a7be1e5a317d55a36",
+    "section": "LR6.7",
+    "status": "LOCKED",
+    "training_records": 14200
+}

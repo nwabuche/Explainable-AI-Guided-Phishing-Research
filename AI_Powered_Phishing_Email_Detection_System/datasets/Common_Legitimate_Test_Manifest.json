@@ -1,0 +1,44 @@
+{
+    "section": "4.6.8.8",
+    "application": "AI-Powered Phishing Email Detection System",
+    "dataset_name": "Common_Legitimate_Test_3600.csv",
+    "dataset_status": "VERIFIED",
+    "source_dataset": "/content/drive/MyDrive/Phishing_Thesis/DistilBERT_Experiment_70_30/A3_Dataset_Split/A3_DistilBERT_Test.csv",
+    "source_dataset_sha256": "6e8656b98b52fde97521f6e630a12f15518f9bc130bd7d7238fb78e0850f06c8",
+    "source_testing_records": 6011,
+    "extracted_records": 3600,
+    "number_of_columns": 9,
+    "columns": [
+        "source_file",
+        "email_text",
+        "normalized_text",
+        "word_count",
+        "label",
+        "body_hash",
+        "dataset_source",
+        "message_index",
+        "email_id"
+    ],
+    "class_distribution": {
+        "legitimate": 3600,
+        "phishing": 0
+    },
+    "class_labels": {
+        "legitimate": 0,
+        "phishing": 1
+    },
+    "email_content_preserved": true,
+    "record_ordering_preserved": true,
+    "missing_email_text": 0,
+    "missing_email_ids": 0,
+    "supported_models": [
+        "Logistic Regression",
+        "Random Forest",
+        "DistilBERT"
+    ],
+    "analysis_configurations": [
+        "Baseline",
+        "Integrated SHAP-Guided"
+    ],
+    "dataset_sha256": "a0e99390bf7ae0340252e23316586c0696a58cb1d2244be7794039d001b40a79"
+}

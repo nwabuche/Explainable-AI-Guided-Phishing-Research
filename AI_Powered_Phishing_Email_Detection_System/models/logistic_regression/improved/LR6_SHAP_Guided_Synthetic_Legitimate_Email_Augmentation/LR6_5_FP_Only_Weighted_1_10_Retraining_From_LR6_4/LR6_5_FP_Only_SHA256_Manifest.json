@@ -1,0 +1,16 @@
+{
+    "additional_phishing_records": 0,
+    "configuration": "FP-Only Weighted Augmentation",
+    "default_weight": 1.0,
+    "files": {
+        "LR6_5_FP_Only_TFIDF_Vectorizer.joblib": "1f6a20ac7714ab79c698a364b53d324bb1c0eea97d6665e51cac6983235b1158",
+        "LR6_5_FP_Only_Weighted_1_10_Model.joblib": "075d35696968f8eae45c720bf3d15c8b7ce78a1e4167e744352bd4a715fa2532",
+        "LR6_5_FP_Only_Weighted_Configuration.json": "70ac7e8defbaf2e591237e832f1d124f900a88600be0adab98034e4629e834cd"
+    },
+    "fp_synthetic_records": 88,
+    "fp_synthetic_weight": 1.1,
+    "section": "LR6.5",
+    "source_augmentation_manifest_sha256": "464451f2d57bb2ba79373932aae659812f50e40d79821ea76d2bbe267a34321e",
+    "status": "LOCKED",
+    "training_records": 14112
+}

@@ -1,0 +1,54 @@
+{
+    "model": "DistilBERT",
+    "baseline_source": "/content/drive/MyDrive/Phishing_Thesis/DistilBERT_Experiment_70_30/A4_Baseline/model",
+    "improved_source": "/content/drive/MyDrive/Phishing_Thesis/DistilBERT_Experiment_70_30/A7_Contextual_Improvement/A7_4_SHAP_Guided_Contextual_Supervision/Run_02/Trained_Model",
+    "decision_threshold": 0.5,
+    "max_length": 256,
+    "batch_size": 16,
+    "files": {
+        "baseline/config.json": {
+            "sha256": "4d24af6a39d08f99d2efd95f0c617a2715f130605e95f99bfb64d62229e2afe8",
+            "size_bytes": 788
+        },
+        "improved/A7_4_Run_02/config.json": {
+            "sha256": "b97e27bdb94969b56b71ff7e03db25e558b80254087174113032e0731732cafe",
+            "size_bytes": 766
+        },
+        "baseline/model.safetensors": {
+            "sha256": "202d4973c584c0f3e742d5085dea7eb4dd05cc2e5879940debb55412f5fd030b",
+            "size_bytes": 267832560
+        },
+        "improved/A7_4_Run_02/model.safetensors": {
+            "sha256": "0dad3cbd5399e4313358ed5ba0949a1ed1f2b281fdb28814ead0594cfc1e6a0a",
+            "size_bytes": 267832560
+        },
+        "baseline/tokenizer.json": {
+            "sha256": "8b79639ec74b46604e730f505186eaafb1006d2fd00f2c4930d168bb7f894680",
+            "size_bytes": 711494
+        },
+        "improved/A7_4_Run_02/tokenizer.json": {
+            "sha256": "0d3aef594edd5f9b53e7f814277a9171dc70ff93eb66bda6e01f7aa53997d963",
+            "size_bytes": 711661
+        },
+        "baseline/tokenizer_config.json": {
+            "sha256": "e1c2a61a99bda00f6c55303a210b30e2f92dcf8b555e215812e2eb583e177ffd",
+            "size_bytes": 351
+        },
+        "improved/A7_4_Run_02/tokenizer_config.json": {
+            "sha256": "b13c219d1bff45e0a01a1dba9e020a83e76accc400c671537fe7449cf7f8a662",
+            "size_bytes": 457
+        },
+        "improved/Evaluation_Record/A7_5_2_Baseline_Comparison.csv": {
+            "sha256": "bb954fda4b128d36bb3495639ae76de0a6b827d40814989231c0631fc9e64fff",
+            "size_bytes": 99
+        },
+        "improved/Evaluation_Record/A7_5_2_Evaluation_Configuration.json": {
+            "sha256": "470b3a72f172c93c339a5d318b9e9d1cdea7499858def65d00d5fdd382f4df13",
+            "size_bytes": 1279
+        },
+        "improved/Evaluation_Record/A7_5_2_Evaluation_Metrics.csv": {
+            "sha256": "58b1fd41ca54c49cadc0d3a6a777429e86fdc0fef3ccd532a729d63a482cb990",
+            "size_bytes": 281
+        }
+    }
+}

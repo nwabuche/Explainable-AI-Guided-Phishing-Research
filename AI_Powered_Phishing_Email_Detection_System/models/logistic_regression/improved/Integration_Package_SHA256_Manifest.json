@@ -1,0 +1,161 @@
+{
+    "package_name": "Logistic_Regression_SHAP_Integration",
+    "hash_algorithm": "SHA-256",
+    "experimental_families": 5,
+    "successful_configurations": 10,
+    "total_original_files": 38,
+    "files": {
+        "LR3_SHAP_Guided_Logit_Adjustment/LR3_4_0_Locked_Bidirectional_Adjustment_Configuration/LR3_4_0_Locked_Adjustment_Rules.csv": {
+            "sha256": "ba1be33d5e67121e716f59cb32b4f81b0e57b50111ef3e367300493cd7a3d832",
+            "size_bytes": 6069
+        },
+        "LR3_SHAP_Guided_Logit_Adjustment/LR3_4_0_Locked_Bidirectional_Adjustment_Configuration/LR3_4_0_Locked_Configuration.json": {
+            "sha256": "69ca114fbe8e3e3ead5bccd12b0e88cf0319d7291535926cc3c26e469d533a93",
+            "size_bytes": 5534
+        },
+        "LR3_SHAP_Guided_Logit_Adjustment/LR3_4_0_Locked_Bidirectional_Adjustment_Configuration/LR3_4_0_Locked_Training_Assessment.json": {
+            "sha256": "2e67f38cb915754198850028f8d70b84ddf8ac43e3deae2eb3e1a650a6df9183",
+            "size_bytes": 2248
+        },
+        "LR3_SHAP_Guided_Logit_Adjustment/LR3_4_0_Locked_Bidirectional_Adjustment_Configuration/LR3_4_0_SHA256_Manifest.json": {
+            "sha256": "a5926af690c52e798d9ef74542b1e6992a666f187d53c35b3051d84e4b6c60ba",
+            "size_bytes": 467
+        },
+        "LR4_SHAP_Guided_Classification_Preservation/LR4_4_0_Locked_Bidirectional_Adjustment_Configuration/LR4_4_0_Locked_Bidirectional_Adjustment_Rules.csv": {
+            "sha256": "f44c6a7ba927a0d5514ca8eee5bfc1f0bd5ddd5db7c171de6028179d4bb58046",
+            "size_bytes": 1815
+        },
+        "LR4_SHAP_Guided_Classification_Preservation/LR4_4_0_Locked_Bidirectional_Adjustment_Configuration/LR4_4_0_Locked_Configuration.json": {
+            "sha256": "7e1e86947acf9f3505a82daf846a4f2c6083cb0044880375e0e581354f909741",
+            "size_bytes": 7423
+        },
+        "LR4_SHAP_Guided_Classification_Preservation/LR4_4_0_Locked_Bidirectional_Adjustment_Configuration/LR4_4_0_SHA256_Manifest.json": {
+            "sha256": "d0cc666625286b924201d6439668da5e650ef48ba2b1d0af185e72eb430d3fab",
+            "size_bytes": 362
+        },
+        "LR4_SHAP_Guided_Classification_Preservation/LR4_4_Eight_Feature_Bidirectional_Adjustment_Rules/LR4_4_Bidirectional_Logit_Adjustment_Rules.csv": {
+            "sha256": "f44c6a7ba927a0d5514ca8eee5bfc1f0bd5ddd5db7c171de6028179d4bb58046",
+            "size_bytes": 1815
+        },
+        "LR4_SHAP_Guided_Classification_Preservation/LR4_4_Eight_Feature_Bidirectional_Adjustment_Rules/LR4_4_Manifest.json": {
+            "sha256": "07c519411dfc69641f1dbdc64e5e4412aa84529d7e9e7321d3974ac591ceb0df",
+            "size_bytes": 2884
+        },
+        "LR4_SHAP_Guided_Classification_Preservation/LR4_4_Eleven_Feature_Bidirectional_Adjustment_Rules/LR4_4_Bidirectional_Logit_Adjustment_Rules.csv": {
+            "sha256": "12e8c9394c4fe636ac769df9124c90aee38a205ecd1555d78fd04a56694ab15f",
+            "size_bytes": 2344
+        },
+        "LR4_SHAP_Guided_Classification_Preservation/LR4_4_Eleven_Feature_Bidirectional_Adjustment_Rules/LR4_4_Manifest.json": {
+            "sha256": "df33ea0c9e2799d3989ed38f2a3a62cee6f1a5a7f34dae82b059451330c74166",
+            "size_bytes": 2935
+        },
+        "LR4_SHAP_Guided_Classification_Preservation/LR4_4_Selected_Bidirectional_Logit_Adjustment_Rules/LR4_4_Bidirectional_Logit_Adjustment_Rules.csv": {
+            "sha256": "3d435d94d2789c93b8ffa5e3bf7fd5d922387fbb8408479593376b9ecd173d04",
+            "size_bytes": 2224
+        },
+        "LR4_SHAP_Guided_Classification_Preservation/LR4_4_Selected_Bidirectional_Logit_Adjustment_Rules/LR4_4_Manifest.json": {
+            "sha256": "17c5fe058d49876d4acb7385cd845439deea963e60291c2a411a04b01e68ddc9",
+            "size_bytes": 3838
+        },
+        "LR5_SHAP_Guided_Probability_Threshold_Optimization/LR5_6_0_Locked_Probability_Threshold_Configuration/LR5_6_0_Locked_Configuration.json": {
+            "sha256": "a0d0467164635be7e18949674fb9fab94945108bd51c4d4907b304970ee21db5",
+            "size_bytes": 12044
+        },
+        "LR5_SHAP_Guided_Probability_Threshold_Optimization/LR5_6_0_Locked_Probability_Threshold_Configuration/LR5_6_0_Locked_Feature_Thresholds.csv": {
+            "sha256": "4803c65c2828769e498251d62f6ddeeab2af923b5e661a14b1471e998ebaf55c",
+            "size_bytes": 1437
+        },
+        "LR5_SHAP_Guided_Probability_Threshold_Optimization/LR5_6_0_Locked_Probability_Threshold_Configuration/LR5_6_0_SHA256_Manifest.json": {
+            "sha256": "50e931ec8bed45743f3f810a45a2a19786eb15b1938ff83d4f3acef24038f488",
+            "size_bytes": 3709
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_5_Bidirectional_Targeted_Oversampling_Retraining/LR6_5_0_Permanent_Lock.json": {
+            "sha256": "06f151219e1c7494a833a8363cf1e9b03ad89576cf160bb91f9dcae72fafb024",
+            "size_bytes": 3898
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_5_Bidirectional_Targeted_Oversampling_Retraining/LR6_5_Oversampled_Logistic_Regression.joblib": {
+            "sha256": "270ba5fc1eab6bb634761b7ae7d6a01596f6516c8a1c0b5bbb2ac91a7ce75dd8",
+            "size_bytes": 327891
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_5_Bidirectional_Targeted_Oversampling_Retraining/LR6_5_Oversampled_TFIDF_Vectorizer.joblib": {
+            "sha256": "1ab032f68ec25a10310f68f510ebcb84454608729825ba6a7be1e5a317d55a36",
+            "size_bytes": 603046
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_5_Bidirectional_Targeted_Oversampling_Retraining/LR6_5_Retraining_Configuration.json": {
+            "sha256": "50557de87fde7ad47480a9af1dafca6a1f1529d7b41a4af2b2f982ce87699678",
+            "size_bytes": 3177
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_5_Bidirectional_Targeted_Oversampling_Retraining/LR6_5_SHA256_Manifest.json": {
+            "sha256": "85ddecb41eb6c5d4778fbb5da974e43e7f1bcef7b8207b5e4db0063957f2d454",
+            "size_bytes": 810
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_5_FP_Only_Weighted_1_10_Retraining_From_LR6_4/LR6_5_FP_Only_SHA256_Manifest.json": {
+            "sha256": "8f9211cf82fe6b9f9070699f870900462e77b758d104a9dad64fe3c1501a0fbd",
+            "size_bytes": 755
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_5_FP_Only_Weighted_1_10_Retraining_From_LR6_4/LR6_5_FP_Only_TFIDF_Vectorizer.joblib": {
+            "sha256": "1f6a20ac7714ab79c698a364b53d324bb1c0eea97d6665e51cac6983235b1158",
+            "size_bytes": 602924
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_5_FP_Only_Weighted_1_10_Retraining_From_LR6_4/LR6_5_FP_Only_Weighted_1_10_Model.joblib": {
+            "sha256": "075d35696968f8eae45c720bf3d15c8b7ce78a1e4167e744352bd4a715fa2532",
+            "size_bytes": 327652
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_5_FP_Only_Weighted_1_10_Retraining_From_LR6_4/LR6_5_FP_Only_Weighted_Configuration.json": {
+            "sha256": "70ac7e8defbaf2e591237e832f1d124f900a88600be0adab98034e4629e834cd",
+            "size_bytes": 5083
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_7_Bidirectional_Oversampling_FP_Weight_1_10/LR6_7_FP_Weight_1_10_Logistic_Regression.joblib": {
+            "sha256": "f719e4001e5b6a98819000e212363936a799a2f060db569a2cc97fa9c4917589",
+            "size_bytes": 327948
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_7_Bidirectional_Oversampling_FP_Weight_1_10/LR6_7_Retraining_Configuration.json": {
+            "sha256": "cbb297ebf7cbbe11296b96fe0cb052054ee0d8458c5c20a54c251865767e8be2",
+            "size_bytes": 5521
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_7_Bidirectional_Oversampling_FP_Weight_1_10/LR6_7_SHA256_Manifest.json": {
+            "sha256": "3d59cb468d9cfebe72be0f41ab19d447cdd466401dd551bd7daaceb4f3060f16",
+            "size_bytes": 863
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_7_Bidirectional_Oversampling_FP_Weight_1_50/LR6_7_0_Permanent_Lock.json": {
+            "sha256": "939a579a103a6a49e664b945e6f10d8919fe05fbc8b4892023ab05f063e83d49",
+            "size_bytes": 6941
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_7_Bidirectional_Oversampling_FP_Weight_1_50/LR6_7_FP_Weight_1_50_Logistic_Regression.joblib": {
+            "sha256": "74226158c54a4649c26696ef20b61188b70f19c4588f688d7fe3fa7ff478ba0d",
+            "size_bytes": 327887
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_7_Bidirectional_Oversampling_FP_Weight_1_50/LR6_7_Retraining_Configuration.json": {
+            "sha256": "6b054319571150352808c824dcad9a8fe1c1e7052a20c6bcb0e765bef660d89a",
+            "size_bytes": 6116
+        },
+        "LR6_SHAP_Guided_Synthetic_Legitimate_Email_Augmentation/LR6_7_Bidirectional_Oversampling_FP_Weight_1_50/LR6_7_SHA256_Manifest.json": {
+            "sha256": "d6e4e73d240c49ff44cda89cec29a1291d21d0e70918b57851c76b70f2f57041",
+            "size_bytes": 863
+        },
+        "LR7_SHAP_Guided_Feature_Specific_Regularization/Bidirectional_Uniform_L2_Regularization/LR7_6_Uniform_L2_Regularization_Retraining/LR7_6_Feature_Scaling.npy": {
+            "sha256": "43cc2a57ced5ea51df2d91c9246f6d6b97d5ea869192ac56da0577c56f74201d",
+            "size_bytes": 400128
+        },
+        "LR7_SHAP_Guided_Feature_Specific_Regularization/Bidirectional_Uniform_L2_Regularization/LR7_6_Uniform_L2_Regularization_Retraining/LR7_6_Regularized_Logistic_Regression.joblib": {
+            "sha256": "2d6c884c1c4321f3a4a448c38cb813e8ce2d6f13ed1bcef8514511dfdea11d13",
+            "size_bytes": 379039
+        },
+        "LR7_SHAP_Guided_Feature_Specific_Regularization/Bidirectional_Uniform_L2_Regularization/LR7_6_Uniform_L2_Regularization_Retraining/LR7_6_Retraining_Configuration.json": {
+            "sha256": "2bd9d5ec6122b72fa6543c9fe9d7c0427a052fedd905dcec303d10e028353527",
+            "size_bytes": 2266
+        },
+        "LR7_SHAP_Guided_Feature_Specific_Regularization/Bidirectional_Uniform_L2_Regularization/LR7_6_Uniform_L2_Regularization_Retraining/LR7_6_SHA256_Manifest.json": {
+            "sha256": "74c344f1e22641da6e56e5f379df88b7feb05c822de909e056cce42a2c611032",
+            "size_bytes": 651
+        },
+        "LR7_SHAP_Guided_Feature_Specific_Regularization/Bidirectional_Uniform_L2_Regularization/LR7_6_Uniform_L2_Regularization_Retraining/LR7_6_Selected_SHAP_Features.csv": {
+            "sha256": "0a6c2688424b3e8b72dfe08a88d2a1c6ce52ce94b7212398d5a9cc9d077b1857",
+            "size_bytes": 79409
+        },
+        "LR7_SHAP_Guided_Feature_Specific_Regularization/Bidirectional_Uniform_L2_Regularization/LR7_6_Uniform_L2_Regularization_Retraining/LR7_6_Uniform_Feature_Penalties.npy": {
+            "sha256": "5e7892fd1da5fee5cfaca05b6c113aa0a4375c5c5c3ec0ad565fd813a37fa47a",
+            "size_bytes": 400128
+        }
+    }
+}

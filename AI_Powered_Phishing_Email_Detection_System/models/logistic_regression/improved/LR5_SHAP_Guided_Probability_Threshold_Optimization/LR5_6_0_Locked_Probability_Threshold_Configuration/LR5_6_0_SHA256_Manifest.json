@@ -1,0 +1,52 @@
+{
+    "adjusted_testing_classification": {
+        "FN": 71,
+        "FP": 10,
+        "TN": 2340,
+        "TP": 3590
+    },
+    "baseline_model_sha256": "578263440407f530f6c14444ddc4ad10f66c23d1b1bdb9c47ea64b2ee03e6585",
+    "baseline_modified": false,
+    "baseline_testing_classification": {
+        "FN": 71,
+        "FP": 17,
+        "TN": 2340,
+        "TP": 3583
+    },
+    "configuration_locked": true,
+    "configuration_status": "LOCKED",
+    "files": {
+        "LR5_6_0_Locked_Configuration.json": "a0d0467164635be7e18949674fb9fab94945108bd51c4d4907b304970ee21db5",
+        "LR5_6_0_Locked_Feature_Thresholds.csv": "4803c65c2828769e498251d62f6ddeeab2af923b5e661a14b1471e998ebaf55c"
+    },
+    "independent_testing_evidence": false,
+    "locking_status": "Completed",
+    "model": "Logistic Regression",
+    "original_dataset_sha256": "8f0a3699c511b56c06d18929273daddf0966e38f2751130c091991c436f7b62f",
+    "overwrite_protection": true,
+    "random_seed": 42,
+    "research_objective_achieved": true,
+    "section": "LR5.6.0",
+    "selected_feature_count": 5,
+    "selected_features": [
+        "your mailbox",
+        "ebay",
+        "click",
+        "bank",
+        "your account"
+    ],
+    "source_artifacts": {
+        "/content/drive/MyDrive/Phishing_Thesis/Logistic_Regression_Experiment_70_30/LR1_6_0_Locked_Baseline/LR1_6_0_Baseline_Configuration.json": "d4485e198259d5b889d08e8929859cd07db7531490092bf747b7c8b31eef3ba3",
+        "/content/drive/MyDrive/Phishing_Thesis/Logistic_Regression_Experiment_70_30/LR1_6_0_Locked_Baseline/LR1_6_0_Locked_Logistic_Regression.joblib": "de46e3d716f3b507e570f919c99740132d1d445c39aad045a577cfd45694cae2",
+        "/content/drive/MyDrive/Phishing_Thesis/Logistic_Regression_Experiment_70_30/LR1_6_0_Locked_Baseline/LR1_6_0_Locked_TFIDF_Vectorizer.joblib": "66a690c7bbf1ce7d86ee67d490bfac6b0523b95b664bb3a6674feade66590734",
+        "/content/drive/MyDrive/Phishing_Thesis/Logistic_Regression_Experiment_70_30/LR1_6_0_Locked_Baseline/LR1_6_0_SHA256_Manifest.json": "0e842e33f5948dcc9ab911725a6789a551d0bd940140cd494298f0ce2f7d71be",
+        "/content/drive/MyDrive/Phishing_Thesis/Logistic_Regression_Experiment_70_30/LR5_SHAP_Guided_Probability_Threshold_Optimization/LR5_6_Final_Feature_Selection_Refinement/LR5_6_Manifest.json": "b7b34c9f556e9093a9c22f68c5ac153f721a83e7a4b24cf71594e4c07ebf656d",
+        "/content/drive/MyDrive/Phishing_Thesis/Logistic_Regression_Experiment_70_30/LR5_SHAP_Guided_Probability_Threshold_Optimization/LR5_6_Final_Feature_Selection_Refinement/LR5_6_Selected_Feature_Thresholds.csv": "4803c65c2828769e498251d62f6ddeeab2af923b5e661a14b1471e998ebaf55c",
+        "/content/drive/MyDrive/Phishing_Thesis/Logistic_Regression_Experiment_70_30/LR5_SHAP_Guided_Probability_Threshold_Optimization/LR5_7_Performance_Evaluation_Refinement/LR5_7_Classification_Comparison.csv": "a3b6394d53b0d12aba8fa3a98601c77dfbf5fa2424242ccabff9e784901674c1",
+        "/content/drive/MyDrive/Phishing_Thesis/Logistic_Regression_Experiment_70_30/LR5_SHAP_Guided_Probability_Threshold_Optimization/LR5_7_Performance_Evaluation_Refinement/LR5_7_Manifest.json": "ec5c9eb51316cb8fa97f50dad36f9f7500d593ffde9fab2c923cd09db50f38fd",
+        "/content/drive/MyDrive/Phishing_Thesis/Logistic_Regression_Experiment_70_30/LR5_SHAP_Guided_Probability_Threshold_Optimization/LR5_7_Performance_Evaluation_Refinement/LR5_7_Performance_Comparison.csv": "d595ee0c8a80d2249d8aafa219a1e344d753b150cb99da0239fba4fca74e425c"
+    },
+    "test_informed_refinement": true,
+    "testing_dataset_sha256": "61c8047148cdc898d6eecba6237e4e0e564e044ceeef658d778899eaae45bbb7",
+    "training_dataset_sha256": "0d7ac4c32f18953c748c5861cee8d1e9dca8217b15e72cd0a15b07ae2c8a9bd4"
+}

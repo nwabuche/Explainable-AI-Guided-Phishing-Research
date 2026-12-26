@@ -1,0 +1,102 @@
+{
+  "experiment": "RF8.8",
+  "title": "SHAP-Guided Feature-Specific Probability Threshold Analysis",
+  "created_utc": "2026-11-16T23:24:21.926314+00:00",
+  "dataset": {
+    "partition": "Original training data only",
+    "training_emails": 14024,
+    "test_dataset_accessed": false
+  },
+  "method": {
+    "model": "Locked XGBoost Random Forest",
+    "baseline_probability_threshold": 0.5,
+    "feature_presence_required": true,
+    "minimum_positive_shap_required": true,
+    "shap_scale": "Raw margin / log-odds",
+    "rule_combination": "An email originally classified as phishing is changed to legitimate when at least one selected feature is present, its SHAP value meets the feature-specific cutoff, and the email phishing probability is below that feature's selected threshold.",
+    "model_retrained": false
+  },
+  "selected_rules": [
+    {
+      "feature": "dear",
+      "minimum_shap": 0.45454418659210205,
+      "probability_threshold": 0.6687066555023194,
+      "safety_margin": 0.011295080184936412,
+      "corrected_individually": 23,
+      "exclusive_corrections": 21,
+      "shared_corrections": 2
+    },
+    {
+      "feature": "account",
+      "minimum_shap": 1.1641063690185547,
+      "probability_threshold": 0.6737483143806459,
+      "safety_margin": 0.0029549598693846546,
+      "corrected_individually": 12,
+      "exclusive_corrections": 11,
+      "shared_corrections": 1
+    },
+    {
+      "feature": "click",
+      "minimum_shap": 0.9412069320678711,
+      "probability_threshold": 0.6176551580429078,
+      "safety_margin": 0.008311390876769909,
+      "corrected_individually": 7,
+      "exclusive_corrections": 7,
+      "shared_corrections": 0
+    },
+    {
+      "feature": "customer",
+      "minimum_shap": 0.003057583002373576,
+      "probability_threshold": 0.5560554862022401,
+      "safety_margin": 0.013661921024322399,
+      "corrected_individually": 6,
+      "exclusive_corrections": 3,
+      "shared_corrections": 3
+    },
+    {
+      "feature": "jose",
+      "minimum_shap": 1.2938169240951538,
+      "probability_threshold": 0.7137115597724916,
+      "safety_margin": 0.053870677947997936,
+      "corrected_individually": 6,
+      "exclusive_corrections": 6,
+      "shared_corrections": 0
+    },
+    {
+      "feature": "annie",
+      "minimum_shap": 1.3920578956604004,
+      "probability_threshold": 0.5993459820747377,
+      "safety_margin": 0.17212945222854603,
+      "corrected_individually": 1,
+      "exclusive_corrections": 1,
+      "shared_corrections": 0
+    },
+    {
+      "feature": "de",
+      "minimum_shap": 1.292068362236023,
+      "probability_threshold": 0.5515363216400148,
+      "safety_margin": 0.13737303018569935,
+      "corrected_individually": 1,
+      "exclusive_corrections": 1,
+      "shared_corrections": 0
+    }
+  ],
+  "training_results": {
+    "original_incorrectly_flagged_legitimate": 79,
+    "legitimate_emails_corrected": 53,
+    "remaining_incorrectly_flagged_legitimate": 26,
+    "reduction_percentage": 67.0886,
+    "new_missed_phishing_emails": 0
+  },
+  "reproducibility": {
+    "rules_sha256": "1939b7e0e8a7f163708b962fcafb21623cd2fcb107e49aea3530090ed7c8a0bc",
+    "corrected_email_ids_sha256": "cb4d2b3f798a82f0d780ae062eefa41571fa4e24a865079ef0f400022cc0627e",
+    "corrected_email_id_indexing": "Zero-based row positions in original training dataset"
+  },
+  "limitations": [
+    "Thresholds were selected using the original training data.",
+    "The reported improvements are in-sample training-data results.",
+    "The safety margins describe observed training-data separation only.",
+    "Generalization to unseen emails has not been established."
+  ]
+}

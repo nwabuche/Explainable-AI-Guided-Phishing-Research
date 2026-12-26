@@ -1,0 +1,81 @@
+{
+    "actual_vocabulary_size": 50000,
+    "all_sample_weights_default": true,
+    "augmented_training_class_distribution": {
+        "legitimate": 8488,
+        "phishing": 5712
+    },
+    "augmented_training_dataset_sha256": "916d0a087fecb8ca25295ef25b1569a0a6406dd4efae3f7390312aa5af3684b5",
+    "augmented_training_records": 14200,
+    "baseline_manifest_sha256": "0e842e33f5948dcc9ab911725a6789a551d0bd940140cd494298f0ce2f7d71be",
+    "baseline_model_sha256": "578263440407f530f6c14444ddc4ad10f66c23d1b1bdb9c47ea64b2ee03e6585",
+    "baseline_modified": false,
+    "classification_threshold": 0.5,
+    "completed_iterations": [
+        21
+    ],
+    "configuration": "SHAP-Guided Bidirectional Targeted Oversampling with Default Sample Weights",
+    "default_weight": 1.0,
+    "fn_oversampling_records": 88,
+    "fn_oversampling_weight": 1.0,
+    "fn_unique_original_training_records": 88,
+    "fp_oversampling_records": 88,
+    "fp_oversampling_weight": 1.0,
+    "fp_unique_original_training_records": 18,
+    "idf_sha256": "6bffe0eaf0e42864beeea5c515637404238d7832e1b2e4928a3a3e284a52769e",
+    "internal_validation_split_used": false,
+    "maximum_features": 50000,
+    "model_converged": true,
+    "model_hyperparameters": {
+        "C": 1.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": null,
+        "max_iter": 1000,
+        "multi_class": "deprecated",
+        "n_jobs": null,
+        "penalty": "l2",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "model_parameters_sha256": "283e0f480d8ea939743946fce4b4498c2fc655eb466e00078969dc3f9fb7f4cd",
+    "model_retrained": true,
+    "new_vectorizer_fitted": true,
+    "ngram_range": [
+        1,
+        5
+    ],
+    "original_dataset_sha256": "8f0a3699c511b56c06d18929273daddf0966e38f2751130c091991c436f7b62f",
+    "original_model_hyperparameters_preserved": true,
+    "original_training_class_distribution": {
+        "legitimate": 8400,
+        "phishing": 5624
+    },
+    "original_training_dataset_sha256": "0d7ac4c32f18953c748c5861cee8d1e9dca8217b15e72cd0a15b07ae2c8a9bd4",
+    "original_training_records": 14024,
+    "original_training_weights_modified": false,
+    "original_vectorizer_cloned": true,
+    "random_seed": 42,
+    "sample_weights_sha256": "f6b14cd9998a778c8395097adb220cb6516b1869e5e3c5987d354d411eca73b3",
+    "section": "LR6.5",
+    "source_augmentation_manifest_sha256": "68d5a18135abf564a81f82887800891fd4c5d2c682028809c35c4a3057ecca2e",
+    "status": "LOCKED",
+    "synthetic_email_records": 0,
+    "test_informed_experiment": true,
+    "testing_dataset_evaluated": false,
+    "testing_dataset_used_for_retraining": false,
+    "testing_partition_previously_used": true,
+    "total_sample_weight": 14200.0,
+    "training_matrix_nonzero_values": 3916288,
+    "training_matrix_shape": [
+        14200,
+        50000
+    ],
+    "training_tfidf_sha256": "378f91dc243a2fac6ae47ab6e13d460ccbde209a8e847cf06f9b18896590d95f",
+    "vocabulary_sha256": "af3f159d5998dcf7c10745cb36149aa087566e1e062d249ef4cfb58c3ceb72c4"
+}

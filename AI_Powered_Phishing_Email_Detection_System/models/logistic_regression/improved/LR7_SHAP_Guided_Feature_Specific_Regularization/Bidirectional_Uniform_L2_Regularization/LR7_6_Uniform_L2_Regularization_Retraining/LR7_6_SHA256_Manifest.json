@@ -1,0 +1,11 @@
+{
+    "experiment": "LR7.6",
+    "model_status": "LOCKED",
+    "files": {
+        "LR7_6_Regularized_Logistic_Regression.joblib": "2d6c884c1c4321f3a4a448c38cb813e8ce2d6f13ed1bcef8514511dfdea11d13",
+        "LR7_6_Uniform_Feature_Penalties.npy": "5e7892fd1da5fee5cfaca05b6c113aa0a4375c5c5c3ec0ad565fd813a37fa47a",
+        "LR7_6_Feature_Scaling.npy": "43cc2a57ced5ea51df2d91c9246f6d6b97d5ea869192ac56da0577c56f74201d",
+        "LR7_6_Selected_SHAP_Features.csv": "0a6c2688424b3e8b72dfe08a88d2a1c6ce52ce94b7212398d5a9cc9d077b1857",
+        "LR7_6_Retraining_Configuration.json": "2bd9d5ec6122b72fa6543c9fe9d7c0427a052fedd905dcec303d10e028353527"
+    }
+}

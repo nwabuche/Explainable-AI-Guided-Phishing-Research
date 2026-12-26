@@ -87,3 +87,38 @@ wandb/
 # Research notebooks, README files, baseline configuration JSON,
 # dependency requirements and aggregate evaluation results
 # remain available in the repository.
+
+# ============================================================
+# Application deployment security
+# ============================================================
+
+.env
+secrets.toml
+.streamlit/secrets.toml
+.venv/
+.venv313/
+venv/
+__pycache__/
+*.pyc
+Common_Legitimate_Test_3600.csv
+Common_Training_14024.csv
+
+# ============================================================
+# Selected application model resources for public deployment
+# ============================================================
+
+!/AI_Powered_Phishing_Email_Detection_System/models/
+!/AI_Powered_Phishing_Email_Detection_System/models/**/*.joblib
+!/AI_Powered_Phishing_Email_Detection_System/models/**/*_Model.json
+!/AI_Powered_Phishing_Email_Detection_System/models/distilbert/baseline/model.safetensors
+!/AI_Powered_Phishing_Email_Detection_System/models/distilbert/improved/A7_4_Run_02/model.safetensors
+
+# Selected LR7 regularization resources
+!/AI_Powered_Phishing_Email_Detection_System/models/logistic_regression/**/LR7_6_Feature_Scaling.npy
+!/AI_Powered_Phishing_Email_Detection_System/models/logistic_regression/**/LR7_6_Uniform_Feature_Penalties.npy
+
+# Public application testing dataset
+!/AI_Powered_Phishing_Email_Detection_System/datasets/
+/AI_Powered_Phishing_Email_Detection_System/datasets/*
+!/AI_Powered_Phishing_Email_Detection_System/datasets/Common_Legitimate_Test_3600.csv
+!/AI_Powered_Phishing_Email_Detection_System/datasets/Common_Legitimate_Test_Manifest.json

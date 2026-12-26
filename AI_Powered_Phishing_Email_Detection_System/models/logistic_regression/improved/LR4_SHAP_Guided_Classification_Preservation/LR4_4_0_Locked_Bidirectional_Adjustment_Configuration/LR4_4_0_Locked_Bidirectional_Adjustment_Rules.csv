@@ -1,0 +1,9 @@
+Rule_ID,Source_Section,Correction_Group,Feature,Feature_Index,Feature_State,Contribution_Condition,Model_Coefficient,Background_Mean,Original_Prediction,Original_Logit_Condition,Adjustment_Direction,Logit_Adjustment,Intended_Prediction,Intended_Classification,Source_Unique_Corrections,Classification_Preservation_Margin,Rule_Status
+LR4_FP_01,LR4.2,FP,your account,49598,Present,Positive,4.0884862380112263,0.011431969305773466,1,Greater than or equal to zero,Negative,-0.57752318931402469,0,Legitimate,6,0.0043678583940348625,Locked
+LR4_FP_02,LR4.2,FP,mailbox,27539,Present,Positive,1.8375731235745167,0.0049868515808130344,1,Greater than or equal to zero,Negative,-0.49243762287099274,0,Legitimate,3,0.34085953314240885,Locked
+LR4_FP_03,LR4.2,FP,account,5045,Present,Positive,5.9850971654447243,0.016285220520661395,1,Greater than or equal to zero,Negative,-0.097533082522227255,0,Legitimate,2,0.0030315829485375589,Locked
+LR4_FP_04,LR4.2,FP,ebay,16632,Present,Positive,3.0556328288174033,0.0049660839604987158,1,Greater than or equal to zero,Negative,-0.16186783751054346,0,Legitimate,1,0.052725036312959772,Locked
+LR4_FN_01,LR4.3,FN,dear,14985,Present,Negative,3.6149912727420941,0.0075418374811857276,0,Less than zero,Positive,0.79926640109965597,1,Phishing,1,0.73063961014437284,Locked
+LR4_FN_02,LR4.3,FN,some,39700,Present,Negative,-0.47553351403942273,0.0055067728470611123,0,Less than zero,Positive,0.4158472822629653,1,Phishing,16,0.12699744154895765,Locked
+LR4_FN_03,LR4.3,FN,m,27295,Present,Negative,-0.46843951444069165,0.0063627860962301294,0,Less than zero,Positive,0.5814613225794778,1,Phishing,9,0.083140789601189202,Locked
+LR4_FN_04,LR4.3,FN,try,45932,Present,Negative,-0.0534496451806643,0.0016085346838956738,0,Less than zero,Positive,0.93328373461695724,1,Phishing,6,0.09326441505314087,Locked

@@ -1,0 +1,6 @@
+AI_Powered_Phishing_Email_Detection_System/models/distilbert/**/*.safetensors filter=lfs diff=lfs merge=lfs -text
+
+# Preserve exact research artifact bytes
+AI_Powered_Phishing_Email_Detection_System/datasets/** -text
+AI_Powered_Phishing_Email_Detection_System/models/**/*.json -text
+AI_Powered_Phishing_Email_Detection_System/models/**/*.csv -text

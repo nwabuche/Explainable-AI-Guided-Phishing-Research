@@ -1,0 +1,13 @@
+{
+    "dataset_sha256": "8f0a3699c511b56c06d18929273daddf0966e38f2751130c091991c436f7b62f",
+    "files": {
+        "RF_Baseline_Config.json": "bfdf19d3c26a1ddc033b0980505d9bd50ece1523faf5c8d1c1164ec01117133b",
+        "RF_Baseline_Model.json": "f565b15d5d50b03152f27a0dbbd0a5ca7e32d57b73ab0dc362534b5226841efa",
+        "RF_Feature_Names.npy": "35e8c20961fa85a0f0c7dcfa4dd89f6af63876d37454e96eebe1a4a49c7c9636",
+        "RF_TFIDF_Vectorizer.joblib": "7530cd7ecb65092371880899c50e9ed82a5e9393f0d303f0efca27b5d84979d8",
+        "RF_Testing_Data.pkl": "758ad320f9b4b3aadc1869c373e08f10cffc341d2cedf4808b86391bec60def9",
+        "RF_Training_Data.pkl": "d5f77a8a0af70a967f3b93d57262f72a8c4d53843dc381c3c190ac027a45b88e",
+        "RF_y_test.npy": "b462c2dae23d0146c19e012e374353a6e9855700a126e8e0b5644e69d2fc330a",
+        "RF_y_train.npy": "7a8600d22e4d87479dada222f4e0441fb9ea3e819e94836f3746fd226503865c"
+    }
+}

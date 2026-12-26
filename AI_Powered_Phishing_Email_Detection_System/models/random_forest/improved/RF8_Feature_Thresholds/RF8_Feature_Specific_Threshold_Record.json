@@ -1,0 +1,130 @@
+{
+  "experiment": "RF8.8",
+  "title": "SHAP-Guided Feature-Specific Probability Threshold Analysis",
+  "created_utc": "2026-11-17T00:02:36.376624+00:00",
+  "dataset": {
+    "partition": "Original training data only",
+    "training_emails": 14024,
+    "test_dataset_accessed_by_this_run": false,
+    "threshold_selection_informed_by_prior_test_errors": true
+  },
+  "research_objective": "Reduce false positive classifications without increasing false negative classifications.",
+  "method": {
+    "model": "Locked XGBoost Random Forest",
+    "baseline_probability_threshold": 0.5,
+    "feature_presence_required": true,
+    "minimum_positive_shap_required": true,
+    "shap_scale": "Raw margin / log-odds",
+    "rule_combination": "An email originally classified as phishing is changed to legitimate when at least one selected feature is present, its SHAP value meets the feature-specific cutoff, and the email phishing probability is below that feature's selected threshold.",
+    "model_retrained": false
+  },
+  "locked_test_baseline_reference": {
+    "testing_emails": 6011,
+    "false_positives": 64,
+    "false_negatives": 191,
+    "note": "Original locked testing baseline. Testing data not accessed by this run."
+  },
+  "refined_probability_thresholds": {
+    "click": 0.591286,
+    "dear": 0.501646,
+    "customer": 0.501646,
+    "account": 0.65988
+  },
+  "selected_rules": [
+    {
+      "feature": "dear",
+      "minimum_shap": 0.45454418659210205,
+      "probability_threshold": 0.501646
+    },
+    {
+      "feature": "account",
+      "minimum_shap": 1.1641063690185547,
+      "probability_threshold": 0.65988
+    },
+    {
+      "feature": "click",
+      "minimum_shap": 0.9412069320678711,
+      "probability_threshold": 0.591286
+    },
+    {
+      "feature": "customer",
+      "minimum_shap": 0.003057583002373576,
+      "probability_threshold": 0.501646
+    },
+    {
+      "feature": "jose",
+      "minimum_shap": 1.2938169240951538,
+      "probability_threshold": 0.7137115597724916
+    },
+    {
+      "feature": "annie",
+      "minimum_shap": 1.3920578956604004,
+      "probability_threshold": 0.5993459820747377
+    },
+    {
+      "feature": "de",
+      "minimum_shap": 1.292068362236023,
+      "probability_threshold": 0.5515363216400148
+    }
+  ],
+  "individual_feature_results": [
+    {
+      "feature": "dear",
+      "legitimate_corrections": 0,
+      "phishing_reclassifications": 0
+    },
+    {
+      "feature": "account",
+      "legitimate_corrections": 10,
+      "phishing_reclassifications": 0
+    },
+    {
+      "feature": "click",
+      "legitimate_corrections": 4,
+      "phishing_reclassifications": 0
+    },
+    {
+      "feature": "customer",
+      "legitimate_corrections": 0,
+      "phishing_reclassifications": 0
+    },
+    {
+      "feature": "jose",
+      "legitimate_corrections": 6,
+      "phishing_reclassifications": 0
+    },
+    {
+      "feature": "annie",
+      "legitimate_corrections": 1,
+      "phishing_reclassifications": 0
+    },
+    {
+      "feature": "de",
+      "legitimate_corrections": 1,
+      "phishing_reclassifications": 0
+    }
+  ],
+  "training_results": {
+    "original_incorrectly_flagged_legitimate": 79,
+    "legitimate_emails_corrected": 22,
+    "remaining_incorrectly_flagged_legitimate": 57,
+    "reduction_percentage": 27.8481,
+    "original_missed_phishing_emails": 483,
+    "final_missed_phishing_emails": 483,
+    "new_missed_phishing_emails": 0
+  },
+  "reproducibility": {
+    "original_record_sha256": "aefd5122cdb6bcb43d253842ea187104d1bed6bd5277d8bdc394231f054ae636",
+    "rules_sha256": "7283ad6c4e05147f4f0d88d97080a5639ef84835717cd539766e765f8038935c",
+    "corrected_email_ids_sha256": "a70ffb9836d5eaebddef5dd18a482165adeb023b851fb4af78c5d0305cd8d0c9",
+    "corrected_email_id_indexing": "Zero-based row positions in original training dataset"
+  },
+  "limitations": [
+    "The original locked Random Forest is unchanged.",
+    "The original seven-rule record is preserved.",
+    "Four probability thresholds were refined after examining previously observed testing errors.",
+    "The reported results use the original training data.",
+    "The reported training results are in-sample.",
+    "Independent generalization has not been established."
+  ]
+}

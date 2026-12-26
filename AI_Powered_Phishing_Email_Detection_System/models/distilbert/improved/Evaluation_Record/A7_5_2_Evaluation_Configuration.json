@@ -1,0 +1,36 @@
+{
+  "experiment": "A7.5.2",
+  "source_model_run": "/content/drive/MyDrive/Phishing_Thesis/DistilBERT_Experiment_70_30/A7_Contextual_Improvement/A7_4_SHAP_Guided_Contextual_Supervision/Run_02",
+  "source_model_directory": "/content/drive/MyDrive/Phishing_Thesis/DistilBERT_Experiment_70_30/A7_Contextual_Improvement/A7_4_SHAP_Guided_Contextual_Supervision/Run_02/Trained_Model",
+  "test_dataset": "Original A3 test partition",
+  "test_dataset_sha256": "6e8656b98b52fde97521f6e630a12f15518f9bc130bd7d7238fb78e0850f06c8",
+  "test_emails": 6011,
+  "legitimate_test_emails": 3600,
+  "phishing_test_emails": 2411,
+  "decision_threshold": 0.5,
+  "max_length": 256,
+  "batch_size": 16,
+  "seed": 42,
+  "label_0": "Legitimate",
+  "label_1": "Phishing",
+  "confusion_matrix_convention": {
+    "TP": "Actual 0, predicted 0",
+    "FP": "Actual 0, predicted 1",
+    "FN": "Actual 1, predicted 0",
+    "TN": "Actual 1, predicted 1"
+  },
+  "positive_class_for_metrics": 1,
+  "original_A4_baseline": {
+    "TP": 3582,
+    "FP": 18,
+    "FN": 21,
+    "TN": 2390
+  },
+  "false_positive_change": -6,
+  "false_negative_change": -1,
+  "numerical_objective_met": true,
+  "evaluation_status": "COMPLETED",
+  "research_status": "EXPLORATORY",
+  "model_retrained": false,
+  "threshold_optimized": false
+}

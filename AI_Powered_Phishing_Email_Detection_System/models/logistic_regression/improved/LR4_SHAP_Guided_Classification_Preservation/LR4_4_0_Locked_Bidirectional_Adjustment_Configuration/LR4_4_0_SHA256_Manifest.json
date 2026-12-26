@@ -1,0 +1,9 @@
+{
+    "configuration_status": "LOCKED",
+    "files": {
+        "LR4_4_0_Locked_Bidirectional_Adjustment_Rules.csv": "f44c6a7ba927a0d5514ca8eee5bfc1f0bd5ddd5db7c171de6028179d4bb58046",
+        "LR4_4_0_Locked_Configuration.json": "7e1e86947acf9f3505a82daf846a4f2c6083cb0044880375e0e581354f909741"
+    },
+    "hash_algorithm": "SHA-256",
+    "section": "LR4.4.0"
+}

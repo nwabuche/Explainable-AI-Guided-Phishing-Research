@@ -1,0 +1,66 @@
+{
+    "section": "LR4.4",
+    "experiment": "Combined SHAP-Guided Bidirectional Logit Adjustment Rule Construction",
+    "rule_status": "LOCKED",
+    "source_sections": [
+        "LR4.2",
+        "LR4.3"
+    ],
+    "adjustment_source": "Original training dataset",
+    "random_seed": 42,
+    "classification_threshold": 0.5,
+    "logit_boundary": 0.0,
+    "fp_rules": 4,
+    "fn_rules": 4,
+    "total_rules": 8,
+    "unique_features": 8,
+    "shared_features": [],
+    "fp_features": [
+        "your account",
+        "mailbox",
+        "account",
+        "ebay"
+    ],
+    "fn_features": [
+        "dear",
+        "some",
+        "m",
+        "try"
+    ],
+    "application_policy": {
+        "classification_threshold": 0.5,
+        "logit_boundary": 0.0,
+        "feature_presence_condition": "TF-IDF value greater than zero",
+        "shap_contribution_definition": "Model coefficient multiplied by (TF-IDF value minus training background mean)",
+        "fp_activation_conditions": [
+            "Feature physically present",
+            "Positive SHAP contribution",
+            "Original baseline logit greater than or equal to zero"
+        ],
+        "fn_activation_conditions": [
+            "Feature physically present",
+            "Negative SHAP contribution",
+            "Original baseline logit less than zero"
+        ],
+        "fp_overlap_policy": "Select the most negative applicable adjustment",
+        "fn_overlap_policy": "Select the most positive applicable adjustment",
+        "cumulative_adjustments": false,
+        "activation_reference": "Original baseline logits",
+        "adjustment_target": "Total email logit",
+        "adjusted_logit_definition": "Original baseline logit plus selected adjustment",
+        "probability_transformation": "Sigmoid",
+        "true_labels_used_for_activation": false
+    },
+    "baseline_model_sha256": "578263440407f530f6c14444ddc4ad10f66c23d1b1bdb9c47ea64b2ee03e6585",
+    "training_dataset_sha256": "0d7ac4c32f18953c748c5861cee8d1e9dca8217b15e72cd0a15b07ae2c8a9bd4",
+    "training_tfidf_sha256": "5c2af0b728ed0cd16b8b9b7279e2f860f583c312bf6919a43a13da0cf0aafbc6",
+    "original_training_logits_sha256": "00abecaea2936d16647620244d9d49969ef06f0b7221e6f9a25ad6ed205ecaca",
+    "source_fp_adjustments_sha256": "d731ab7baeb4446b0e008cd0541f33f7d2bae169e78dee053010eb5c8f9c0a1e",
+    "source_fp_manifest_sha256": "8d8b5344d9e6300c14fe7c5e3a9c63be855ee63a88613d98195bfda74521cd0c",
+    "source_fn_adjustments_sha256": "eed99df7c839155972a6469256820f9f0494fc4498c8d19d281adbd68a111d32",
+    "source_fn_manifest_sha256": "bc443583a279e1e4c74b81be9e85bd856bb34a2a2f3880ab74bec443db9cb233",
+    "combined_adjustment_rules_sha256": "f44c6a7ba927a0d5514ca8eee5bfc1f0bd5ddd5db7c171de6028179d4bb58046",
+    "adjustment_value_integrity": "Verified",
+    "baseline_integrity": "Verified",
+    "rule_construction_status": "Passed"
+}

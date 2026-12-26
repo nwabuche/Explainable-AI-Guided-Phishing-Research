@@ -1,0 +1,10 @@
+{
+    "configuration_status": "LOCKED",
+    "files": {
+        "LR3_4_0_Locked_Adjustment_Rules.csv": "ba1be33d5e67121e716f59cb32b4f81b0e57b50111ef3e367300493cd7a3d832",
+        "LR3_4_0_Locked_Configuration.json": "69ca114fbe8e3e3ead5bccd12b0e88cf0319d7291535926cc3c26e469d533a93",
+        "LR3_4_0_Locked_Training_Assessment.json": "2e67f38cb915754198850028f8d70b84ddf8ac43e3deae2eb3e1a650a6df9183"
+    },
+    "hash_algorithm": "SHA-256",
+    "section": "LR3.4.0"
+}
